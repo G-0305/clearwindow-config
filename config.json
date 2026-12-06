@@ -6,7 +6,7 @@
                      "quick_pvt":  true
                  },
     "quota":  {
-                  "advice":  6,
+                  "advice":  7,
                   "chat":  20
               },
     "prompts":  {
@@ -16,3 +16,4 @@
     "knowledgeUrl":  "",
     "updateUrl":  ""
 }
+
